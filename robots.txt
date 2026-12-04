@@ -1,4 +1,6 @@
-# PLACEHOLDER — re-point to the ACTUAL Render address from the dashboard before publish.
 User-agent: *
 Allow: /
-Sitemap: https://bhoomirtc.onrender.com/sitemap.xml
+Sitemap: https://bhoomirtc.statichost.page/sitemap.xml
+
+
+
